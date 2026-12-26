@@ -52,5 +52,4 @@ Playback, seek, volume, shuffle, track metadata and opening `spotify:` URIs are
 supported. `Stop` pauses. Loop mode and track lists are not supported.
 
 If you use nvim, perhaps mine [nvim config](https://github.com/etieppo/nvim) will be
-a great place to test, just open and press `<leader>mm` twice after install deps
-with `:Deps i`
+a great place to test(it get some plugins and a lot of lang treesitters), open,`:Max`(enable features that can't be included into servers, like the music module), `:Deps i` (install some needed including this adapter) and press `<leader>mm`
